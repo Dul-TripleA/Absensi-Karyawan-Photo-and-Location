@@ -1,0 +1,26 @@
+@import 'tailwindcss';
+@import "@fortawesome/fontawesome-free/css/all.min.css";
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+}
+
+.dataTables_wrapper .dataTables_filter input {
+    @apply rounded-lg border border-gray-300 px-3 py-2 text-sm;
+}
+
+.dataTables_wrapper .dataTables_length select {
+    @apply rounded-lg border border-gray-300 px-3 py-2 text-sm;
+}
+
+#approvalTable tbody tr {
+    @apply hover:bg-gray-50 transition;
+}
+
+.paginate_button {
+    @apply rounded-lg border border-gray-300 px-3 py-2 mx-1;
+}
